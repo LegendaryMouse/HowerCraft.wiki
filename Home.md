@@ -12,10 +12,10 @@ Some of the exciting features of HowerCraft include:
 
 - Customizable hovercrafts
 - Fully destructible blocks
--Different game modes
--A variety of enemies
--Stunning graphics and visual effects
--Challenging levels
+- Different game modes
+- A variety of enemies
+- Stunning graphics and visual effects
+- Challenging levels
 
 ## Development Team
 HowerCraft has been developed by a group of dedicated and passionate developers who have spent countless hours perfecting the game. The team consists of three members, including game designers, developers, engineers, and artists who have collaborated to create one of the most exciting games in the market.
