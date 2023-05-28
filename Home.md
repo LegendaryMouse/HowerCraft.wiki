@@ -10,8 +10,8 @@ The game is set in a futuristic world where you will use your skills to avoid ob
 ## Features
 Some of the exciting features of HowerCraft include:
 
--Customizable hovercrafts
--Fully destructible blocks
+- Customizable hovercrafts
+- Fully destructible blocks
 -Different game modes
 -A variety of enemies
 -Stunning graphics and visual effects
