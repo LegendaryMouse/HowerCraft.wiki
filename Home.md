@@ -1,5 +1,5 @@
-#GitHub Wiki for HowerCraft
-##Overview
+# GitHub Wiki for HowerCraft
+## Overview
 HowerCraft is an exciting action-packed game that puts you in control of a customizable hovercar to defeat your enemies and clear your path through obstacles. The game features fully destructible blocks that add an extra level of realism and intensity to your gameplay experience.
 
 ##Gameplay
