@@ -1,0 +1,1 @@
+_Thank you for reading and for your interest in HowerCraft. We appreciate your feedback and support as we continue to develop this game._
